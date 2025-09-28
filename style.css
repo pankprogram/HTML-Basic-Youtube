@@ -1,0 +1,12 @@
+body{
+    background-color: #4c3119;
+    color:#fff
+}
+
+a[href^="mailto"]::before {
+  content: "📧 ";
+}
+
+a[href^="tel"]::before {
+  content: "📞 ";
+}
